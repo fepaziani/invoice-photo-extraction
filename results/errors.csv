@@ -1,0 +1,65 @@
+file,level,kind_true,total_true,total_pred,description_true,description_pred
+test_00002.jpg,medium,nota_fiscal,772.60,772.6,CANETA AZUL CX 50,CANETA ATUL CX
+test_00004.jpg,heavy,nota_fiscal,4451.57,4451.57,TECLADO USB ABNT2,
+test_00008.jpg,medium,nota_fiscal,728.56,728.56,CABO HDMI 2 METROS,OD VI. UNIT VI. TOTAL
+test_00011.jpg,heavy,comprovante,2109.91,2109.91,FARMÁCIA RIO VERDE S.A.,
+test_00016.jpg,heavy,nota_fiscal,16724.52,16724.52,FILTRO DE AR MOTOR,"MS SH MESAS BDA, GDA DD 43 ? 41.00 4.70%"
+test_00022.jpg,heavy,nota_fiscal,9435.29,9435.29,PILHA AA PACOTE 4,
+test_00028.jpg,heavy,nota_fiscal,3243.90,3243.9,PAPEL A4 500 FOLHAS,
+test_00029.jpg,heavy,comprovante,2806.51,2806.51,COMERCIAL VILA NOVA ME,
+test_00034.jpg,heavy,nota_fiscal,5693.34,5693.34,DETERGENTE 500ML CX 24,
+test_00040.jpg,heavy,nota_fiscal,4928.54,,TONER IMPRESSORA LASER,
+test_00058.jpg,heavy,nota_fiscal,8625.43,8625.43,LAMPADA LED 9W,
+test_00064.jpg,heavy,nota_fiscal,1714.32,1714.32,EXTENSAO 5 TOMADAS,
+test_00065.jpg,heavy,comprovante,2943.69,2943.69,FARMÁCIA CAMPO BELO S.A.,
+test_00070.jpg,heavy,nota_fiscal,10114.44,10114.44,FITA ISOLANTE 20M,
+test_00076.jpg,heavy,nota_fiscal,6467.47,,PAPEL A4 500 FOLHAS,
+test_00083.jpg,heavy,comprovante,1383.73,1383.73,ELÉTRICA RIO VERDE LTDA,
+test_00088.jpg,heavy,nota_fiscal,5642.65,5642.65,PASTILHA DE FREIO DIANT,
+test_00094.jpg,heavy,nota_fiscal,11130.64,11130.64,DETERGENTE 500ML CX 24,
+test_00106.jpg,heavy,nota_fiscal,9234.84,9234.84,TONER IMPRESSORA LASER,
+test_00107.jpg,heavy,comprovante,2754.65,2754.65,DISTRIBUIDORA SÃO JORGE S.A.,
+test_00110.jpg,medium,nota_fiscal,10015.72,10015.72,PILHA AA PACOTE 4,"CABO MOMI 3 METROS S Z""9.10"
+test_00112.jpg,heavy,nota_fiscal,110.97,110.97,CANETA AZUL CX 50,
+test_00113.jpg,heavy,comprovante,2767.02,2767.02,COMERCIAL CAMPO BELO S.A.,
+test_00118.jpg,heavy,nota_fiscal,524.69,524.69,LAMPADA LED 9W,
+test_00128.jpg,medium,nota_fiscal,14563.79,14563.79,CARTUCHO TINTA PRETO,QLEO MOTOR 5W30 11 ?
+test_00136.jpg,heavy,nota_fiscal,14962.64,14962.64,PASTILHA DE FREIO DIANT,
+test_00137.jpg,heavy,comprovante,1045.65,1045.65,COMERCIAL BOA VISTA ME,
+test_00142.jpg,heavy,nota_fiscal,12538.35,12538.35,OLEO MOTOR 5W30 1L,
+test_00148.jpg,heavy,nota_fiscal,10394.00,10394.0,EXTENSAO 5 TOMADAS,
+test_00154.jpg,heavy,nota_fiscal,2660.24,2660.24,DISJUNTOR BIPOLAR 32A,
+test_00158.jpg,medium,nota_fiscal,2112.36,2112.36,CANETA AZUL CX 50,CANETA ATUL CX
+test_00160.jpg,heavy,nota_fiscal,10324.61,10324.61,CANETA AZUL CX 50,
+test_00161.jpg,heavy,comprovante,451.23,451.23,ELÉTRICA BOA VISTA EIRELI,
+test_00166.jpg,heavy,nota_fiscal,7443.68,7443.68,CANETA AZUL CX 50,
+test_00167.jpg,heavy,comprovante,1252.86,1252.86,PAPELARIA RIO VERDE EIRELI,
+test_00178.jpg,heavy,nota_fiscal,3142.24,3142.24,TONER IMPRESSORA LASER,
+test_00184.jpg,heavy,nota_fiscal,7624.82,7624.82,LUVA NITRILICA CX 100,
+test_00190.jpg,heavy,nota_fiscal,11215.81,11715.81,FILTRO DE AR MOTOR,
+test_00191.jpg,heavy,comprovante,260.16,260.16,DISTRIBUIDORA SERRA AZUL S.A.,
+test_00196.jpg,heavy,nota_fiscal,16149.02,16149.02,PASTILHA DE FREIO DIANT,DETERGENTE 300ML CX
+test_00202.jpg,heavy,nota_fiscal,21935.54,935.54,FITA ISOLANTE 20M,CEO MITIS SA DI R
+test_00206.jpg,medium,nota_fiscal,11857.31,11857.31,AGUA MINERAL 500ML FD 12,AGUA MINERAL SOOML FD
+test_00208.jpg,heavy,nota_fiscal,5722.10,,AGUA MINERAL 500ML FD 12,
+test_00214.jpg,heavy,nota_fiscal,3529.00,,AGUA MINERAL 500ML FD 12,
+test_00220.jpg,heavy,nota_fiscal,3205.41,3205.41,FITA ISOLANTE 20M,
+test_00221.jpg,heavy,comprovante,66.77,66.77,FERRAGENS SANTA LUZIA S.A.,
+test_00226.jpg,heavy,nota_fiscal,973.31,973.31,DISJUNTOR BIPOLAR 32A,
+test_00227.jpg,heavy,comprovante,1341.87,1341.87,FERRAGENS RIO VERDE ME,
+test_00232.jpg,heavy,nota_fiscal,14200.98,14200.98,OLEO MOTOR 5W30 1L,
+test_00233.jpg,heavy,comprovante,2535.00,2535.0,MERCADINHO LAGOA SECA LTDA,
+test_00238.jpg,heavy,nota_fiscal,15950.46,15950.46,AGUA MINERAL 500ML FD 12,
+test_00244.jpg,heavy,nota_fiscal,14956.51,14956.51,DETERGENTE 500ML CX 24,
+test_00245.jpg,heavy,comprovante,552.81,5552.81,AUTO PEÇAS LAGOA SECA ME,AUTO PEÇAS LAGOA SECA ME
+test_00250.jpg,heavy,nota_fiscal,5243.80,5243.8,LUVA NITRILICA CX 100,
+test_00256.jpg,heavy,nota_fiscal,10526.12,14926.17,PAPEL A4 500 FOLHAS,
+test_00268.jpg,heavy,nota_fiscal,14415.36,14415.36,TECLADO USB ABNT2,
+test_00269.jpg,heavy,comprovante,2033.33,2033.33,COMERCIAL CAMPO BELO EIRELI,
+test_00275.jpg,heavy,comprovante,107.35,107.35,COMERCIAL BOA VISTA S.A.,
+test_00280.jpg,heavy,nota_fiscal,1461.84,1461.84,PILHA AA PACOTE 4,
+test_00284.jpg,medium,nota_fiscal,2618.19,2618.19,DETERGENTE 500ML CX 24,DETERGENTE SOOML CX
+test_00286.jpg,heavy,nota_fiscal,231.93,231.93,CABO HDMI 2 METROS,
+test_00287.jpg,heavy,comprovante,1167.94,1167.94,COMERCIAL LAGOA SECA ME,
+test_00292.jpg,heavy,nota_fiscal,4288.96,4288.96,FILTRO DE AR MOTOR,
+test_00298.jpg,heavy,nota_fiscal,13081.34,13091.34,FILTRO DE AR MOTOR,

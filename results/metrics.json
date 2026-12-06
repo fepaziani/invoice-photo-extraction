@@ -1,0 +1,46 @@
+{
+  "all": {
+    "documents": 300,
+    "type": 1.0,
+    "total": 0.97,
+    "description_exact": 0.63,
+    "description_close": 0.79
+  },
+  "light": {
+    "documents": 100,
+    "type": 1.0,
+    "total": 1.0,
+    "description_exact": 0.85,
+    "description_close": 1.0
+  },
+  "medium": {
+    "documents": 100,
+    "type": 1.0,
+    "total": 1.0,
+    "description_exact": 0.76,
+    "description_close": 0.93
+  },
+  "heavy": {
+    "documents": 100,
+    "type": 1.0,
+    "total": 0.91,
+    "description_exact": 0.28,
+    "description_close": 0.44
+  },
+  "nota_fiscal": {
+    "documents": 150,
+    "type": 1.0,
+    "total": 0.947,
+    "description_exact": 0.433,
+    "description_close": 0.687
+  },
+  "comprovante": {
+    "documents": 150,
+    "type": 1.0,
+    "total": 0.993,
+    "description_exact": 0.827,
+    "description_close": 0.893
+  },
+  "seconds_per_document": 0.46,
+  "minutes_per_1000_documents": 7.7
+}
