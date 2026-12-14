@@ -2,7 +2,7 @@
 
 Reads bad phone photos of Brazilian fiscal documents. It decides whether each one is a *nota fiscal* (DANFE) or a card sales slip, finds the page in the picture, flattens it and pulls out the total and the description.
 
-At Alvarez & Marsal I built the original for a financial dispute: tens of thousands of invoice photos from every Brazilian state, most of them poor, where a consultant needed about a week to review 1,000 by hand. A deep learning model brought that to about ten minutes and sent the values straight into the finance entries and the forecast. Those photos belong to the client, so this repository rebuilds the pipeline from scratch on synthetic documents photographed by code, and measures it.
+At a consulting firm I built the original for a financial dispute: tens of thousands of invoice photos from every Brazilian state, most of them poor, where a consultant needed about a week to review 1,000 by hand. A deep learning model brought that to about ten minutes and sent the values straight into the finance entries and the forecast. Those photos belong to the client, so this repository rebuilds the pipeline from scratch on synthetic documents photographed by code, and measures it.
 
 ![Four test photos: two light, two heavy](samples/photos.jpg)
 
